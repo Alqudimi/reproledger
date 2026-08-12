@@ -26,6 +26,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
+  "build>=1.2",
   "coverage>=7.6",
   "mypy>=1.13",
   "pytest>=8.3",
