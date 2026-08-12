@@ -1,0 +1,8 @@
+services:
+  reproledger:
+    build: .
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace:ro
+    entrypoint: ["reproledger"]
+    command: ["--help"]
