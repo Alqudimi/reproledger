@@ -4,6 +4,13 @@ All notable changes to ReproLedger are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow semantic versioning where practical.
 
+## [Unreleased]
+
+### Added
+
+- Coverage-gap suite closing untested failure and boundary branches in the CLI, evidence store, artifact hashing, command runner, and export pipelines.
+- Adversarial tests for invalid run IDs, tampered manifests, corrupted SQLite indexes, symlink and unreadable artifacts, unexecutable commands, path traversal, and out-of-range limits.
+
 ## [0.1.0] - 2026-08-12
 
 ### Added
